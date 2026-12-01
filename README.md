@@ -12,7 +12,7 @@ for documented testing and the exact builds covered.
 | Project | Scope | Representative lab |
 | --- | --- | --- |
 | [PHP2Shell — CVE-2026-109618 / CVE-2026-109619](https://github.com/godylockz/CVE-2026-109618-109619) | PHP memory corruption and stale request state; reproducible labs and RCE profiles tied to specific mod_php and PHP-FPM builds and configurations. | Bundled mod_php and PHP-FPM labs |
-| [Craft CMS — CVE-2026-92592](https://github.com/godylockz/CVE-2026-92592) | Authenticated RCE through signed-cookie reuse and Twig rendering; requires a Control Panel account without active 2FA. | No named lab documented |
+| [Craft CMS — CVE-2026-92592](https://github.com/godylockz/CVE-2026-92592) | Authenticated RCE through signed-cookie reuse and Twig rendering; requires a Control Panel account without active 2FA. | HTB [Layover](https://app.hackthebox.com/machines/984) (Decrypt Mail Creds) |
 | [Craft CMS — CVE-2025-32432](https://github.com/godylockz/CVE-2025-32432) | Unauthenticated RCE through attacker-controlled asset-transform configuration and a Yii behavior gadget, with session-file and nginx-log inclusion methods. | HTB [Orion](https://app.hackthebox.com/machines/Orion) |
 | [Gogs — CVE-2025-8110](https://github.com/godylockz/CVE-2025-8110) | Authenticated repository-content API writes through symlinks with the Gogs service account's permissions. | HTB Enterprise [Branch](https://roadmap.hackthebox.com/changelog/new-exclusive-scenarios-available-on-htb-enterprise) |
 | [Zabbix — CVE-2024-42327](https://github.com/godylockz/CVE-2024-42327) | Privilege escalation to remote code execution. | HTB [Unrested](https://app.hackthebox.com/machines/Unrested) |
