@@ -1,3 +1,6 @@
+[submodule "CVE-2026-142748"]
+	path = CVE-2026-142748
+	url = https://github.com/godylockz/CVE-2026-142748.git
 [submodule "CVE-2026-109618-109619"]
 	path = CVE-2026-109618-109619
 	url = https://github.com/godylockz/CVE-2026-109618-109619.git

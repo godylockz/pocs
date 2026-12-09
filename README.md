@@ -11,6 +11,7 @@ for documented testing and the exact builds covered.
 
 | Project | Scope | Representative lab |
 | --- | --- | --- |
+| [NemesIIS — CVE-2026-142748](https://github.com/godylockz/CVE-2026-142748) | Pre-authentication code execution in IIS with classic ASP.NET Framework; read-only header check and nonce-bound execution proofs. | Windows Server 2025 IIS/ASP.NET |
 | [PHP2Shell — CVE-2026-109618 / CVE-2026-109619](https://github.com/godylockz/CVE-2026-109618-109619) | PHP memory corruption and stale request state; reproducible labs and RCE profiles tied to specific mod_php and PHP-FPM builds and configurations. | Bundled mod_php and PHP-FPM labs |
 | [Craft CMS — CVE-2026-92592](https://github.com/godylockz/CVE-2026-92592) | Authenticated RCE through signed-cookie reuse and Twig rendering; requires a Control Panel account without active 2FA. | HTB [Layover](https://app.hackthebox.com/machines/984) |
 | [Craft CMS — CVE-2025-32432](https://github.com/godylockz/CVE-2025-32432) | Unauthenticated RCE through attacker-controlled asset-transform configuration and a Yii behavior gadget, with session-file and nginx-log inclusion methods. | HTB [Orion](https://app.hackthebox.com/machines/Orion) |
