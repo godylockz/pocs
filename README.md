@@ -1,13 +1,14 @@
 # PoCs & research
 
 Public proof-of-concepts and security research maintained by godylockz.
-Code, requirements, testing evidence, and attribution live in the linked repositories.
+Code, requirements, and attribution live in the linked repositories.
 Some projects adapt prior research; inclusion here does not claim original discovery.
 
 ## Proof-of-concepts
 
-Hack The Box names are representative lab references. See each project's README
-for setup, usage, and limits.
+Hack The Box names are representative lab references, not vendor
+affected-product lists. See each project's README for setup, usage, and limits,
+and the vendor advisory for affected products and updates.
 
 | Project | Scope | Representative lab |
 | --- | --- | --- |
