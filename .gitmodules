@@ -28,3 +28,6 @@
 [submodule "CVE-2021-44967"]
 	path = CVE-2021-44967
 	url = https://github.com/godylockz/CVE-2021-44967.git
+[submodule "ares"]
+	path = ares
+	url = https://github.com/godylockz/ares.git

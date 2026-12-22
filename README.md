@@ -22,6 +22,15 @@ for documented testing and the exact builds covered.
 | [Ghost — CVE-2023-40028](https://github.com/godylockz/CVE-2023-40028) | Arbitrary file-read proof-of-concept for Ghost CMS. | HTB [LinkVortex](https://www.hackthebox.com/machines/linkvortex) |
 | [LimeSurvey — CVE-2021-44967](https://github.com/godylockz/CVE-2021-44967) | Authenticated remote code execution. | HTB [Heal](https://app.hackthebox.com/machines/640) |
 
+## Shared tooling
+
+| Project | Scope |
+| --- | --- |
+| [Ares](https://github.com/godylockz/ares) | Pinned .NET Framework callback relays used by NemesIIS and TrustFall. |
+
+This index pins each submodule to a specific commit. Dependabot proposes newer
+commits; update a consumer's Ares pin only after its tests pass.
+
 Use these projects only on systems you own or are authorized to test.
 Check each repository for prerequisites and evidence limits.
 
