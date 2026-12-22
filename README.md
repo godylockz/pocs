@@ -7,11 +7,13 @@ Some projects adapt prior research; inclusion here does not claim original disco
 ## Proof-of-concepts
 
 Hack The Box names are representative lab references. See each project's README
-for documented testing and the exact builds covered.
+for setup, usage, and limits.
 
 | Project | Scope | Representative lab |
 | --- | --- | --- |
-| [NemesIIS — CVE-2026-142748](https://github.com/godylockz/CVE-2026-142748) | Pre-authentication code execution in IIS with classic ASP.NET Framework; active nonce-bound check and command proof. | Windows Server 2025 IIS/ASP.NET |
+| [NemesIIS — CVE-2026-142748](https://github.com/godylockz/CVE-2026-142748) | Pre-authentication code execution in IIS with classic ASP.NET Framework; active nonce-bound check and command proof. | HTB [DarkTrust](https://app.hackthebox.com/machines/1029) |
+| [IIS2Bleed — CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705) | HTTP/2 range over-read, machineKey recovery, and explicit legacy ViewState command test. | HTB [DarkTrust](https://app.hackthebox.com/machines/1029) |
+| [TrustFall — CVE-2026-88235](https://github.com/godylockz/CVE-2026-88235) | Interactive CBS privilege-boundary check and protected file copy. | HTB [DarkTrust](https://app.hackthebox.com/machines/1029) |
 | [PHP2Shell — CVE-2026-109618 / CVE-2026-109619](https://github.com/godylockz/CVE-2026-109618-109619) | PHP memory corruption and stale request state; reproducible labs and RCE profiles tied to specific mod_php and PHP-FPM builds and configurations. | Bundled mod_php and PHP-FPM labs |
 | [Craft CMS — CVE-2026-92592](https://github.com/godylockz/CVE-2026-92592) | Authenticated RCE through signed-cookie reuse and Twig rendering; requires a Control Panel account without active 2FA. | HTB [Layover](https://app.hackthebox.com/machines/984) |
 | [Craft CMS — CVE-2025-32432](https://github.com/godylockz/CVE-2025-32432) | Unauthenticated RCE through attacker-controlled asset-transform configuration and a Yii behavior gadget, with session-file and nginx-log inclusion methods. | HTB [Orion](https://app.hackthebox.com/machines/Orion) |
@@ -26,7 +28,7 @@ for documented testing and the exact builds covered.
 
 | Project | Scope |
 | --- | --- |
-| [Ares](https://github.com/godylockz/ares) | Pinned .NET Framework callback relays used by NemesIIS and TrustFall. |
+| [Ares](https://github.com/godylockz/ares) | Reusable .NET Framework callback relays; consumers pin tested commits. |
 
 This index pins each submodule to a specific commit. Dependabot proposes newer
 commits; update a consumer's Ares pin only after its tests pass.
